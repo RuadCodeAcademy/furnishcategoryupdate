@@ -1,0 +1,43 @@
+﻿@model CategoryCreateVM
+
+<div class="container">
+
+    <h2>Update Category</h2>
+
+    <form asp-area="Admin"
+          asp-controller="Category"
+          asp-action="Update"
+          asp-route-id="@ViewContext.RouteData.Values["id"]"
+          method="post">
+
+        <div class="form-group mb-3">
+
+            <label asp-for="NameVM"></label>
+
+            <input asp-for="NameVM"
+                   class="form-control"
+                   placeholder="Category Name" />
+
+            <span asp-validation-for="NameVM"
+                  class="text-danger"></span>
+
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Update
+        </button>
+
+        <a asp-action="Index"
+           class="btn btn-secondary">
+            Back
+        </a>
+
+    </form>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

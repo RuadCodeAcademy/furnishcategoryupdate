@@ -1,0 +1,85 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewProject.bundle.scp.css",
+      "PackagePath": "staticwebassets\\NewProject.tipzht3esh.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif",
+      "PackagePath": "staticwebassets\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png",
+      "PackagePath": "staticwebassets\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\about.css",
+      "PackagePath": "staticwebassets\\public\\css\\about.css"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\global.css",
+      "PackagePath": "staticwebassets\\public\\css\\global.css"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\about-store.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\about-store.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-boss-chair.png",
+      "PackagePath": "staticwebassets\\public\\images\\collection-boss-chair.png"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-chair.png",
+      "PackagePath": "staticwebassets\\public\\images\\collection-chair.png"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-lamp.png",
+      "PackagePath": "staticwebassets\\public\\images\\collection-lamp.png"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\slider-img-3.png",
+      "PackagePath": "staticwebassets\\public\\images\\slider-img-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-1.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\team-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-2.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\team-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-3.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\team-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-4.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\team-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\testimonial-bg.jpg",
+      "PackagePath": "staticwebassets\\public\\images\\testimonial-bg.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NewProject.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NewProject.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NewProject.props",
+      "PackagePath": "build\\NewProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NewProject.props",
+      "PackagePath": "buildMultiTargeting\\NewProject.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NewProject.props",
+      "PackagePath": "buildTransitive\\NewProject.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

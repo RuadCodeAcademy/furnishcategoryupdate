@@ -1,0 +1,34 @@
+﻿@using NewProject.Areas.Admin.ViewModels.Slider
+@model SliderCreateVM
+
+<div class="container">
+    <form asp-area="Admin" asp-controller="slider" asp-action="create" method="post" enctype="multipart/form-data">
+        <div class="form-group">
+            <label asp-for="NameVM">Slider Name</label>
+            <input asp-for="NameVM" class="form-control" aria-describedby="emailHelp" placeholder="Name">
+
+        </div>
+        <div class="form-group">
+            <label asp-for="InfoVM">Slider Info</label>
+            <input asp-for="InfoVM" class="form-control" aria-describedby="emailHelp" placeholder="Info">
+
+        </div>
+        <div class="form-group">
+            <label asp-for="ImageVM">Slider Image</label>
+            <input asp-for="ImageVM"type="file" class="form-control" aria-describedby="emailHelp" placeholder="Image">
+
+        </div>
+        <div class="form-group">
+            <label asp-for="DescriptionVM">Slider Description</label>
+            <input asp-for="DescriptionVM" class="form-control" aria-describedby="emailHelp" placeholder="Description">
+
+        </div>
+        <div class="form-group">
+            <label asp-for="PriceVM">Slider Price</label>
+            <input asp-for="PriceVM" class="form-control" aria-describedby="emailHelp" placeholder="Price">
+
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create</button>
+    </form>
+</div>

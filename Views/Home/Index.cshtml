@@ -1,0 +1,74 @@
+﻿@using NewProject.ViewModels
+@model HomeVM
+
+<section class="intro-slider">
+    <i class="fa-solid fa-arrow-left-long arrows"></i>
+    <div class="slide-card">
+        @foreach (Slider slider in Model.Sliders)
+        {
+            <h4 class="poppins-regular-italic">@slider.Info</h4>
+            <h1>@slider.Name</h1>
+            <img src="@slider.Image" alt="Crafted royal comfort sofa">
+            <p>@slider.Description</p>
+            <p class="price poppins-bold">$@slider.Price</p>
+            <a href="#">View Details</a>
+        }
+    </div>
+    <i class="fa-solid fa-arrow-right-long arrows arrow-passive"></i>
+</section>
+
+<section class="collection-section">
+    <div class="section-inner">
+        <div class="collection-title">
+            <h2>Our Favourite Collection</h2>
+            <p>
+                We are inspired by the realities of life today, in which traditional divides between personal and
+                professional space are more fluid.
+            </p>
+        </div>
+
+        <div class="products-row">
+            @foreach(Product product in Model.Products)
+            {
+                <div class="product-card">
+                    <div class="product-img-box">
+                        <img src="@product.Image" alt="Modern Chair">
+                    </div>
+                    <h3>@product.Name</h3>
+                    <p><del>$@product.Price</del> $@product.DiscountedPrice</p>
+                </div>
+            }
+
+            
+        </div>
+
+        <div class="slider-dots">
+            <span class="active-dot"></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</section>
+
+<section class="testimonial-section">
+    <div class="testimonial-bg">
+        <div class="testimonial-card">
+            <p class="poppins-regular-italic">
+                "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. cupidatat non proident, sunt in
+                culpa qui officia deserunt mollit anim id est laborum."
+            </p>
+            <h3>John Deo</h3>
+            <span>CEO, Company Name</span>
+        </div>
+    </div>
+
+    <div class="newsletter">
+        <h2>Subscribe to our Newsletter</h2>
+        <form action="#">
+            <input type="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</section>

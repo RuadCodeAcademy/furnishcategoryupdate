@@ -1,0 +1,1670 @@
+{
+  "Version": 1,
+  "Hash": "zOIMIvrv/+EfNz3hKgsX4phQ09UO9ylUoD6xcaeUolo=",
+  "Source": "NewProject",
+  "BasePath": "_content/NewProject",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "NewProject\\wwwroot",
+      "Source": "NewProject",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NewProject.styles.css",
+      "SourceId": "NewProject",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "NewProject#[.{fingerprint}]?.styles.css",
+      "AssetKind": "All",
+      "AssetMode": "CurrentProject",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ApplicationBundle",
+      "Fingerprint": "tipzht3esh",
+      "Integrity": "9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NewProject.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewProject.bundle.scp.css",
+      "SourceId": "NewProject",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "NewProject#[.{fingerprint}]!.bundle.scp.css",
+      "AssetKind": "All",
+      "AssetMode": "Reference",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "ScopedCss",
+      "AssetTraitValue": "ProjectBundle",
+      "Fingerprint": "tipzht3esh",
+      "Integrity": "9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewProject.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "images/slider/5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload#[.{fingerprint}]?.jfif",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xq5sogt3sv",
+      "Integrity": "GfR8RrLFhgAJlRsdSd0v7mAb0dS8FLt4A5p+E9brCs0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "images/slider/8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3)#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7g2s6di8p7",
+      "Integrity": "mcoxlkEYKgir/PfNAGsk2ID1Ha7eZ/BuSWBHtxGY7NM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\about.css",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/css/about#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "doas9rlw8k",
+      "Integrity": "85X5+BSKAJTgBsEvUgBjLWI21g9A3DF07Ik16dTege8=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\css\\about.css"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\global.css",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/css/global#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "d1q0zyt0le",
+      "Integrity": "0R7NVyEArbA81pMnfRR6Cw6WYKvmJ0+JuDGjfVMfxT4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\css\\global.css"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\about-store.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/about-store#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "w4d3w0y40x",
+      "Integrity": "wFrsIv1K/aPkOY5R25k0fS80VEUpJ2+RWarsscJGeHw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\about-store.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-boss-chair.png",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/collection-boss-chair#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nb0iyzzvy8",
+      "Integrity": "I5DTOWSJ9e59CoZyQyudJbueJ57o5iLaHVxlnM8cOB0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\collection-boss-chair.png"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-chair.png",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/collection-chair#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q9wsv6bmi8",
+      "Integrity": "XhmQMLwfSLk6yuSzV9YMHtrXYykkVh4skzZ9blCFR58=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\collection-chair.png"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-lamp.png",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/collection-lamp#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pyxy7vpl97",
+      "Integrity": "jwzhJ4afNuCrZTheTI0obDsO+kvy2rZaPZb9aD1GIrk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\collection-lamp.png"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\slider-img-3.png",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/slider-img-3#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "em84ckxnlu",
+      "Integrity": "Ws/uSMqBWkHNAnbrs6QJX3KflYiXI127j4TIQ2K7vv0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\slider-img-3.png"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-1.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/team-1#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nrj616y5f4",
+      "Integrity": "k4Lk1qqK9I5ZKxQ1o2+HuW8pTrP7e918busYz9GTP+w=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\team-1.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-2.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/team-2#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "vxo6cpbzst",
+      "Integrity": "w8M6vT6POeI0ve2IRFym4WPgc2m7gEe5uQGSvB7iv9g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\team-2.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-3.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/team-3#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q6o3z6werj",
+      "Integrity": "zgfs9Ebv2R+oteiX2ZDODWWMqs1YinAOxrpW+/h1gZ4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\team-3.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-4.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/team-4#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "196aof8fz3",
+      "Integrity": "JTLLx6Z94DFDbVyQ/A3QOD0h5iR2qT2nBkQtcdQX3mg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\team-4.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\testimonial-bg.jpg",
+      "SourceId": "NewProject",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\",
+      "BasePath": "_content/NewProject",
+      "RelativePath": "public/images/testimonial-bg#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "f0v90t4rob",
+      "Integrity": "wWbDtMw6RdHn6yszvr9n9n7DS5ItGVYdisjzw6KZrOM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\public\\images\\testimonial-bg.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/slider/5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6697"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/pjpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GfR8RrLFhgAJlRsdSd0v7mAb0dS8FLt4A5p+E9brCs0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:27:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GfR8RrLFhgAJlRsdSd0v7mAb0dS8FLt4A5p+E9brCs0="
+        }
+      ]
+    },
+    {
+      "Route": "images/slider/5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.xq5sogt3sv.jfif",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6697"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/pjpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GfR8RrLFhgAJlRsdSd0v7mAb0dS8FLt4A5p+E9brCs0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:27:13 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xq5sogt3sv"
+        },
+        {
+          "Name": "label",
+          "Value": "images/slider/5d94eb3b-13ee-4202-9583-90892e7e3ebbdownload.jfif"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GfR8RrLFhgAJlRsdSd0v7mAb0dS8FLt4A5p+E9brCs0="
+        }
+      ]
+    },
+    {
+      "Route": "images/slider/8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).7g2s6di8p7.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "135861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mcoxlkEYKgir/PfNAGsk2ID1Ha7eZ/BuSWBHtxGY7NM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7g2s6di8p7"
+        },
+        {
+          "Name": "label",
+          "Value": "images/slider/8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-mcoxlkEYKgir/PfNAGsk2ID1Ha7eZ/BuSWBHtxGY7NM="
+        }
+      ]
+    },
+    {
+      "Route": "images/slider/8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\images\\slider\\8c4f2b84-84e4-4ad2-be51-13f77a5af0adScreenshot (3).png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "135861"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"mcoxlkEYKgir/PfNAGsk2ID1Ha7eZ/BuSWBHtxGY7NM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-mcoxlkEYKgir/PfNAGsk2ID1Ha7eZ/BuSWBHtxGY7NM="
+        }
+      ]
+    },
+    {
+      "Route": "NewProject.bundle.scp.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewProject.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28="
+        }
+      ]
+    },
+    {
+      "Route": "NewProject.styles.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NewProject.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28="
+        }
+      ]
+    },
+    {
+      "Route": "NewProject.tipzht3esh.bundle.scp.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\NewProject.bundle.scp.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tipzht3esh"
+        },
+        {
+          "Name": "label",
+          "Value": "NewProject.bundle.scp.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28="
+        }
+      ]
+    },
+    {
+      "Route": "NewProject.tipzht3esh.styles.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\obj\\Debug\\net8.0\\scopedcss\\bundle\\NewProject.styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1128"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tipzht3esh"
+        },
+        {
+          "Name": "label",
+          "Value": "NewProject.styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9WBmrRcIAaQ5X9WYnBqQjb0am7WhBwCDsatk+LVa+28="
+        }
+      ]
+    },
+    {
+      "Route": "public/css/about.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\about.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3848"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"85X5+BSKAJTgBsEvUgBjLWI21g9A3DF07Ik16dTege8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-85X5+BSKAJTgBsEvUgBjLWI21g9A3DF07Ik16dTege8="
+        }
+      ]
+    },
+    {
+      "Route": "public/css/about.doas9rlw8k.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\about.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3848"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"85X5+BSKAJTgBsEvUgBjLWI21g9A3DF07Ik16dTege8=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "doas9rlw8k"
+        },
+        {
+          "Name": "label",
+          "Value": "public/css/about.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-85X5+BSKAJTgBsEvUgBjLWI21g9A3DF07Ik16dTege8="
+        }
+      ]
+    },
+    {
+      "Route": "public/css/global.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\global.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9032"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0R7NVyEArbA81pMnfRR6Cw6WYKvmJ0+JuDGjfVMfxT4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0R7NVyEArbA81pMnfRR6Cw6WYKvmJ0+JuDGjfVMfxT4="
+        }
+      ]
+    },
+    {
+      "Route": "public/css/global.d1q0zyt0le.css",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\css\\global.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9032"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0R7NVyEArbA81pMnfRR6Cw6WYKvmJ0+JuDGjfVMfxT4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "d1q0zyt0le"
+        },
+        {
+          "Name": "label",
+          "Value": "public/css/global.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0R7NVyEArbA81pMnfRR6Cw6WYKvmJ0+JuDGjfVMfxT4="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/about-store.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\about-store.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "855079"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wFrsIv1K/aPkOY5R25k0fS80VEUpJ2+RWarsscJGeHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wFrsIv1K/aPkOY5R25k0fS80VEUpJ2+RWarsscJGeHw="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/about-store.w4d3w0y40x.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\about-store.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "855079"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wFrsIv1K/aPkOY5R25k0fS80VEUpJ2+RWarsscJGeHw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "w4d3w0y40x"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/about-store.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wFrsIv1K/aPkOY5R25k0fS80VEUpJ2+RWarsscJGeHw="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-boss-chair.nb0iyzzvy8.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-boss-chair.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I5DTOWSJ9e59CoZyQyudJbueJ57o5iLaHVxlnM8cOB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nb0iyzzvy8"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/collection-boss-chair.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-I5DTOWSJ9e59CoZyQyudJbueJ57o5iLaHVxlnM8cOB0="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-boss-chair.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-boss-chair.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "346395"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"I5DTOWSJ9e59CoZyQyudJbueJ57o5iLaHVxlnM8cOB0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-I5DTOWSJ9e59CoZyQyudJbueJ57o5iLaHVxlnM8cOB0="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-chair.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-chair.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "155389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XhmQMLwfSLk6yuSzV9YMHtrXYykkVh4skzZ9blCFR58=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XhmQMLwfSLk6yuSzV9YMHtrXYykkVh4skzZ9blCFR58="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-chair.q9wsv6bmi8.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-chair.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "155389"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XhmQMLwfSLk6yuSzV9YMHtrXYykkVh4skzZ9blCFR58=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q9wsv6bmi8"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/collection-chair.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XhmQMLwfSLk6yuSzV9YMHtrXYykkVh4skzZ9blCFR58="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-lamp.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-lamp.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "66254"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jwzhJ4afNuCrZTheTI0obDsO+kvy2rZaPZb9aD1GIrk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-jwzhJ4afNuCrZTheTI0obDsO+kvy2rZaPZb9aD1GIrk="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/collection-lamp.pyxy7vpl97.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\collection-lamp.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "66254"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"jwzhJ4afNuCrZTheTI0obDsO+kvy2rZaPZb9aD1GIrk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pyxy7vpl97"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/collection-lamp.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-jwzhJ4afNuCrZTheTI0obDsO+kvy2rZaPZb9aD1GIrk="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/slider-img-3.em84ckxnlu.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\slider-img-3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "295522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ws/uSMqBWkHNAnbrs6QJX3KflYiXI127j4TIQ2K7vv0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "em84ckxnlu"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/slider-img-3.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ws/uSMqBWkHNAnbrs6QJX3KflYiXI127j4TIQ2K7vv0="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/slider-img-3.png",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\slider-img-3.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "295522"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ws/uSMqBWkHNAnbrs6QJX3KflYiXI127j4TIQ2K7vv0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ws/uSMqBWkHNAnbrs6QJX3KflYiXI127j4TIQ2K7vv0="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-1.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70649"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k4Lk1qqK9I5ZKxQ1o2+HuW8pTrP7e918busYz9GTP+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-k4Lk1qqK9I5ZKxQ1o2+HuW8pTrP7e918busYz9GTP+w="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-1.nrj616y5f4.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-1.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70649"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"k4Lk1qqK9I5ZKxQ1o2+HuW8pTrP7e918busYz9GTP+w=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nrj616y5f4"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/team-1.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-k4Lk1qqK9I5ZKxQ1o2+HuW8pTrP7e918busYz9GTP+w="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-2.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "76342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w8M6vT6POeI0ve2IRFym4WPgc2m7gEe5uQGSvB7iv9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-w8M6vT6POeI0ve2IRFym4WPgc2m7gEe5uQGSvB7iv9g="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-2.vxo6cpbzst.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-2.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "76342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"w8M6vT6POeI0ve2IRFym4WPgc2m7gEe5uQGSvB7iv9g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "vxo6cpbzst"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/team-2.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-w8M6vT6POeI0ve2IRFym4WPgc2m7gEe5uQGSvB7iv9g="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-3.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71426"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zgfs9Ebv2R+oteiX2ZDODWWMqs1YinAOxrpW+/h1gZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-zgfs9Ebv2R+oteiX2ZDODWWMqs1YinAOxrpW+/h1gZ4="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-3.q6o3z6werj.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-3.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "71426"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"zgfs9Ebv2R+oteiX2ZDODWWMqs1YinAOxrpW+/h1gZ4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q6o3z6werj"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/team-3.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-zgfs9Ebv2R+oteiX2ZDODWWMqs1YinAOxrpW+/h1gZ4="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-4.196aof8fz3.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JTLLx6Z94DFDbVyQ/A3QOD0h5iR2qT2nBkQtcdQX3mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "196aof8fz3"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/team-4.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-JTLLx6Z94DFDbVyQ/A3QOD0h5iR2qT2nBkQtcdQX3mg="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/team-4.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\team-4.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "70583"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"JTLLx6Z94DFDbVyQ/A3QOD0h5iR2qT2nBkQtcdQX3mg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-JTLLx6Z94DFDbVyQ/A3QOD0h5iR2qT2nBkQtcdQX3mg="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/testimonial-bg.f0v90t4rob.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\testimonial-bg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8142612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wWbDtMw6RdHn6yszvr9n9n7DS5ItGVYdisjzw6KZrOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "f0v90t4rob"
+        },
+        {
+          "Name": "label",
+          "Value": "public/images/testimonial-bg.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-wWbDtMw6RdHn6yszvr9n9n7DS5ItGVYdisjzw6KZrOM="
+        }
+      ]
+    },
+    {
+      "Route": "public/images/testimonial-bg.jpg",
+      "AssetFile": "C:\\Users\\Classtime.PC_6_213_18\\Desktop\\newfurnish\\wwwroot\\public\\images\\testimonial-bg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8142612"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"wWbDtMw6RdHn6yszvr9n9n7DS5ItGVYdisjzw6KZrOM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 15 May 2026 07:08:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-wWbDtMw6RdHn6yszvr9n9n7DS5ItGVYdisjzw6KZrOM="
+        }
+      ]
+    }
+  ]
+}

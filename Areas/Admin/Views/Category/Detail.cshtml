@@ -1,0 +1,29 @@
+﻿@model Category
+
+
+
+<h2>Detail</h2>
+
+
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Ad</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+            <tr>
+                <td>@Model.Id</td>
+                <td>@Model.Name</td>
+                
+            </tr>
+
+        <a asp-action="Index"  class="btn btn-warning btn-sm">
+            Back
+        </a>
+        
+    </tbody>
+</table>

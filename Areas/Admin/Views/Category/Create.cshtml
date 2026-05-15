@@ -1,0 +1,13 @@
+﻿@model CategoryCreateVM
+
+<div class="container">
+    <form asp-area="Admin" asp-controller="category" asp-action="create" method="post">
+        <div class="form-group">
+            <label asp-for="NameVM">Category Name</label>
+            <input asp-for="NameVM" class="form-control" aria-describedby="emailHelp" placeholder="Name">
+           
+        </div>
+       
+        <button type="submit" class="btn btn-primary">Create</button>
+    </form>
+</div>

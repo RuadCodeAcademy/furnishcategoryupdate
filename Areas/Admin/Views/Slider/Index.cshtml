@@ -1,0 +1,48 @@
+﻿
+@model List<Slider>
+
+<div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">Id</th>
+                <th scope="col">Image</th>
+                <th scope="col">Name</th>
+                <th scope="col">Price</th>
+                <th scope="col">Description</th>
+                <th scope="col">Info</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Slider slider in Model)
+            {
+                <tr>
+                    <th scope="row">@slider.Id</th>
+                    <td><img src="@slider.Image"></img></td>
+                    <td>@slider.Name</td>
+                    <td>@slider.Price</td>
+                    <td>@slider.Description</td>
+                    <td>@slider.Info</td>
+
+                    <a asp-action="update" asp-route-id="@slider.Id" class="btn btn-warning btn-sm">
+                        Update
+                    </a>
+
+                    <a asp-action="delete" asp-route-id="@slider.Id" class="btn btn-danger btn-sm">
+                        Delete
+                    </a>
+                    <a asp-action="detail" asp-route-id="@slider.Id" class="btn btn-danger btn-sm">
+                        Detail
+                    </a>
+                    <a asp-action="create" asp-route-id="@slider.Id" class="btn btn-danger btn-sm">
+                        Create
+                    </a>
+
+                </tr>
+
+                
+            }
+
+        </tbody>
+    </table>
+</div>
